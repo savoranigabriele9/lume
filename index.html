@@ -97,10 +97,18 @@ footer{background:var(--ink);color:#fff;padding:38px max(5vw,18px) 42px}footer .
 #avviso{position:fixed;left:50%;bottom:92px;translate:-50% 0;z-index:12;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;width:max-content;max-width:min(92vw,430px);opacity:0;visibility:hidden;transition:.25s;border:1.5px solid #fff}#avviso.si{opacity:1;visibility:visible}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style>
+#menu{display:none;align-items:center;gap:9px;min-height:46px;padding:8px 12px;border:1.500px solid currentColor;border-radius:99px;background:transparent;color:inherit;font-family:inherit;font-size:16px;font-weight:600;line-height:1;margin:0;cursor:pointer;white-space:nowrap}
+#menu i{position:relative;width:20px;height:14px;flex:none}#menu i::before,#menu i::after{content:"";position:absolute;left:0;right:0;height:2px;background:currentColor;transition:transform .2s,top .2s}#menu i::before{top:2px}#menu i::after{top:10px}
+#menu[aria-expanded=true] i::before{top:6px;transform:rotate(45deg)}#menu[aria-expanded=true] i::after{top:6px;transform:rotate(-45deg)}
+@media(max-width:780px){body header .in{gap:9px}body header .btn{padding-inline:15px}#menu{display:inline-flex}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent);box-shadow:0 18px 26px #0000002b;padding:2px max(5vw,18px) 16px;max-height:calc(100vh - 80px);overflow:auto}nav.aperto{display:grid;gap:0}
+header nav a,header nav a:not(.logo){padding:15px 0;font-size:19px;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}header nav a:last-child{border:0}}
+</style>
 </head>
 <body>
 <div class="note"><p>Sito di esempio: salone, persone, indirizzo e prezzi sono inventati.</p></div>
-<header><div class="in"><a class="logo" href="#inizio">Lume</a><nav><a href="#servizi">Servizi e prezzi</a><a href="#lavori">Lavori</a><a href="#dove">Orari</a></nav><a class="btn" href="#prenota">Prenota</a></div></header>
+<header><div class="in"><a class="logo" href="#inizio">Lume</a><nav id="voci-menu" aria-label="Menu"><a href="#servizi">Servizi e prezzi</a><a href="#lavori">Lavori</a><a href="#dove">Orari</a></nav><a class="btn" href="#prenota">Prenota</a><button type="button" id="menu" aria-expanded="false" aria-controls="voci-menu"><i aria-hidden="true"></i>Menu</button></div></header>
 <main>
 <section class="hero" id="inizio">
  <canvas id="chioma" role="img" aria-label="Una chioma mossa che riempie lo schermo e prende il colore scelto"></canvas>
@@ -239,6 +247,13 @@ $('ore').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i==dd?'oggi':''}"><span>
 {let s;if(oggi&&mm>=oggi[0]&&mm<oggi[1])s=`Adesso siamo aperti, fino alle ${hm(oggi[1])}.`;else if(oggi&&mm<oggi[0])s=`Apriamo oggi alle ${hm(oggi[0])}.`;else{const g=giorni[0];s=`Adesso siamo chiusi. Riapriamo ${GG[g.getDay()].toLowerCase()} alle ${hm(ORE[g.getDay()][0])}.`}$('stato').textContent=s}
 const parti=d=>{if(d&&Array.isArray(d.s))Object.assign(st,d);tinta();aggiorna()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({...st}));hot?.ready?hot.ready(parti):parti();
+}
+</script>
+<script>
+{
+const m=document.getElementById('menu'),n=document.getElementById('voci-menu'),apri=a=>{n.classList.toggle('aperto',a);m.setAttribute('aria-expanded',a)},aperto=()=>n.classList.contains('aperto');
+m.addEventListener('click',()=>apri(!aperto()));n.addEventListener('click',e=>{if(e.target.closest('a'))apri(false)});
+document.addEventListener('click',e=>{if(aperto()&&!e.target.closest('header'))apri(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&aperto()){apri(false);m.focus()}});
 }
 </script>
 </body>

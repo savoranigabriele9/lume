@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Lume parrucchieri</title>
+<meta name="claude:search" content="Sito di esempio per un salone di parrucchieri moderno e inventato. In apertura una chioma animata a tutto schermo cambia colore con un tocco e si pettina con il dito; poi si sceglie la lunghezza, si compongono i servizi con prezzo e durata, si scelgono giorno e ora e si prepara il messaggio WhatsApp. Sito vetrina, hair salon landing page, prenotazione.">
+<meta name="description" content="Esempio di sito moderno per parrucchieri: prova il colore, scegli i servizi, guarda prezzo e durata e prenota su WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Lume, sito di esempio per parrucchieri">
+<meta property="og:description" content="Esempio di sito moderno per parrucchieri: prova il colore, scegli i servizi, guarda prezzo e durata e prenota su WhatsApp.">
+<meta property="og:url" content="https://savoranigabriele9.github.io/lume/">
+<meta property="og:image" content="https://savoranigabriele9.github.io/lume/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Funnel+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--deep:#3a120a;--mid:#b8492b;--light:#f2a36b;--tint:#fbe9e0;--btn:#a63c1f;--ink:#1b1513;--soft:#6a5f5a;--line:#e4dcd7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.big{font-family:"Funnel Display","Funnel Sans",system-ui,sans-serif;font-weight:600;line-height:1.04;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px)}h2{font-size:clamp(33px,4.4vw,54px)}h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0;max-width:56ch}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}ul{list-style:none;margin:0;padding:0}
+.band{padding:clamp(56px,7.5vw,112px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 28px;border:0;border-radius:99px;background:var(--btn);color:#fff;font-weight:600;text-decoration:none;transition:background .5s}
+.btn:hover{filter:brightness(1.12)}.btn[disabled]{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.note{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 16px}.note p{margin:auto}
+
+header{position:sticky;top:0;z-index:9;background:#fff;padding:10px max(5vw,18px)}
+header .in{display:flex;align-items:center;gap:28px}
+.logo{font-size:30px;font-weight:700;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:8px 22px}
+@media(max-width:780px){nav{display:none}}
+
+.hero{position:relative;overflow:clip;background:linear-gradient(var(--deep),var(--mid) 60%,var(--light));color:#fff;min-height:min(860px,calc(100svh - 120px));display:flex;padding:0 max(5vw,18px)}
+#chioma{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--deep) 2%,transparent 56%);opacity:.86;transition:background .5s}
+.hero .in{position:relative;z-index:2;width:100%;margin:0 auto;display:flex;flex-direction:column;justify-content:space-between;gap:190px;pointer-events:none;padding-top:clamp(34px,5vw,76px)}
+.hero .in>*{pointer-events:auto}.hero .t{display:grid;gap:16px;max-width:780px;pointer-events:none}.hero .t p{font-size:clamp(18px,1.6vw,21px)}
+.prova{background:#fff;color:var(--ink);border-radius:26px 26px 0 0;padding:22px 26px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 34px;align-items:center;width:min(100%,900px)}
+.prova b{font:600 25px/1.1 "Funnel Display",system-ui,sans-serif;letter-spacing:-.02em;display:block}.prova p{color:var(--soft);font-size:16px}
+#tinte{display:flex;gap:10px;grid-column:1/-1}
+#tinte button{flex:1 1 0;height:62px;border:0;border-radius:16px;padding:0;transition:flex .35s;outline-offset:3px}
+#tinte button[aria-pressed=true]{flex-grow:2.3;box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
+@media(max-width:640px){.prova{grid-template-columns:minmax(0,1fr);padding:18px 18px 20px;margin:0 -8px;width:auto}#tinte{gap:7px}#tinte button{height:52px;border-radius:12px}.hero .in{gap:150px}.prova .btn{width:100%}}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:22px 40px;margin-bottom:clamp(28px,4vw,52px)}.top>div:first-child{display:grid;gap:12px}.top p{color:var(--soft);font-size:18px}
+.seg{display:flex;border-radius:99px;background:var(--tint);padding:5px;transition:background .5s}
+.seg button{border:0;background:none;border-radius:99px;min-height:46px;padding:8px 22px;font-weight:600}.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 44px}
+.cols h3{padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.voce{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto 30px;gap:0 14px;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:15px 0;min-height:78px}
+.voce b{font-weight:600;font-size:18px;line-height:1.25}.voce small{grid-column:1;font-size:15px;color:var(--soft)}
+.voce .big{font-size:26px;grid-column:2;grid-row:1/3}
+.voce i{grid-column:3;grid-row:1/3;width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);position:relative;transition:background .2s}
+.voce i::before,.voce i::after{content:"";position:absolute;left:7px;right:7px;top:12px;height:2px;background:var(--ink)}.voce i::after{transform:rotate(90deg)}
+.voce[aria-pressed=true] i{background:var(--btn);border-color:var(--btn)}.voce[aria-pressed=true] i::before{background:#fff}.voce[aria-pressed=true] i::after{opacity:0}
+.voce:hover b{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:940px){.cols{grid-template-columns:minmax(0,1fr);gap:38px}}
+@media(max-width:480px){.seg{width:100%}.seg button{flex:1;padding:8px 6px}}
+
+#prenota{overflow:clip;background:var(--deep);color:#fff;transition:background .5s}
+#prenota .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px clamp(36px,6vw,96px);align-items:center}
+#prenota .form{display:grid;gap:30px}#prenota h3{margin-bottom:12px}
+.pick{display:flex;flex-wrap:wrap;gap:9px}
+.pick button{min-height:50px;padding:8px 18px;border-radius:14px;border:1.5px solid #ffffff75;background:none;font-weight:500;color:#fff}
+.pick button:hover{background:#ffffff1f}.pick button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--ink)}
+#giorni button{display:grid;justify-items:center;line-height:1.15;padding:9px 16px;font-size:15px}#giorni b{font:600 23px/1.1 "Funnel Display",sans-serif}
+.chat{background:#efe7de;color:var(--ink);border-radius:30px;padding:20px;display:grid;gap:16px;box-shadow:0 30px 60px #0005}
+.chat .capo{display:flex;gap:12px;align-items:center}.chat .capo span{width:46px;height:46px;border-radius:50%;background:linear-gradient(150deg,var(--mid),var(--light));transition:background .5s}.chat .capo b{display:block;line-height:1.2}.chat .capo small{font-size:14px;color:#5e554e}
+#msg{background:#d9fdd3;border-radius:18px 4px 18px 18px;padding:14px 16px;white-space:pre-line;justify-self:end;width:min(100%,360px);min-height:150px;font-size:16px;overflow-wrap:anywhere}
+.chat .btn{background:#0b7a45;color:#fff;width:100%}.chat>p{font-size:14px;color:#5e554e;text-align:center;margin:auto}
+@media(max-width:900px){#prenota .in{grid-template-columns:minmax(0,1fr)}}
+
+.frecce{display:flex;gap:10px}.frecce button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:none;font-size:22px;line-height:1}.frecce button:hover{background:var(--ink);color:#fff}
+#lavori{padding-right:0}#lavori .top{padding-right:max(5vw,18px,calc((100vw - 1240px)/2))}
+#lavori .in{max-width:none;margin-left:max(0px,calc((90vw - 1240px)/2))}
+#nastro{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,18px) 16px 0;scrollbar-width:thin}
+#nastro li{flex:0 0 min(76vw,340px);scroll-snap-align:start}#nastro canvas{display:block;width:100%;aspect-ratio:4/5;border-radius:24px;background:var(--mid)}
+#nastro b{display:block;font:600 21px/1.2 "Funnel Display",sans-serif;margin-top:14px}#nastro small{font-size:16px;color:var(--soft)}
+
+#dove{background:var(--tint);transition:background .5s}
+#dove .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(36px,7vw,110px)}
+#dove .big{font-size:clamp(26px,2.9vw,38px);line-height:1.15;margin:20px 0 12px}
+#ore{margin-top:22px}#ore li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #0002}#ore li.oggi{font-weight:600;border-bottom:2px solid var(--ink)}
+#dove .btn{margin-top:24px}#ciuffo{display:block;width:100%;height:auto;aspect-ratio:2/1;border-radius:24px;margin-top:34px;background:var(--mid)}#stato{font-weight:600;font-size:18px;margin-top:14px}
+@media(max-width:760px){#dove .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#fff;padding:38px max(5vw,18px) 42px}footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:end;justify-content:space-between}footer p{font-size:15px}
+
+#barra{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--ink);color:#fff;padding:10px max(5vw,18px) calc(10px + env(safe-area-inset-bottom,0px));transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+#barra.su{transform:none;visibility:visible}#barra .in{display:flex;align-items:center;justify-content:space-between;gap:16px}#barra b{font:600 24px/1.1 "Funnel Display",sans-serif;display:block}#barra small{font-size:14px;opacity:.85}#barra .btn{background:#fff;color:var(--ink);min-height:48px;padding:8px 24px}
+#avviso{position:fixed;left:50%;bottom:92px;translate:-50% 0;z-index:12;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;width:max-content;max-width:min(92vw,430px);opacity:0;visibility:hidden;transition:.25s;border:1.5px solid #fff}#avviso.si{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="note"><p>Sito di esempio: salone, persone, indirizzo e prezzi sono inventati.</p></div>
+<header><div class="in"><a class="logo" href="#inizio">Lume</a><nav><a href="#servizi">Servizi e prezzi</a><a href="#lavori">Lavori</a><a href="#dove">Orari</a></nav><a class="btn" href="#prenota">Prenota</a></div></header>
+<main>
+<section class="hero" id="inizio">
+ <canvas id="chioma" role="img" aria-label="Una chioma mossa che riempie lo schermo e prende il colore scelto"></canvas>
+ <div class="in">
+  <div class="t"><h1>Prova il colore prima di sederti</h1><p>Tocca una tinta qui sotto, poi passa il dito sui capelli.</p></div>
+  <div class="prova"><div aria-live="polite"><b id="tn"></b><p id="td"></p></div><button class="btn" id="voglio" type="button">Voglio questo</button><div id="tinte" role="group" aria-label="Tinte"></div></div>
+ </div>
+</section>
+
+<section class="band" id="servizi"><div class="in">
+ <div class="top"><div><h2>Servizi e prezzi</h2><p>Dicci quanto sono lunghi i tuoi capelli e scegli cosa vuoi fare. Prezzo e durata li vedi subito.</p></div><div class="seg" id="lun" role="group" aria-label="Lunghezza dei capelli"></div></div>
+ <div class="cols" id="listino"></div>
+</div></section>
+
+<section class="band" id="prenota"><div class="in">
+ <div class="form"><h2>Prenota in un minuto</h2>
+  <div><h3>Con chi</h3><div class="pick" id="chi" role="group" aria-label="Con chi"></div></div>
+  <div><h3>Che giorno</h3><div class="pick" id="giorni" role="group" aria-label="Giorno"></div></div>
+  <div><h3>A che ora</h3><div class="pick" id="orari" role="group" aria-label="Ora"></div></div>
+ </div>
+ <div class="chat"><div class="capo"><span></span><div><b>Lume parrucchieri</b><small>Il tuo messaggio è già scritto</small></div></div><div id="msg" aria-live="polite"></div><a class="btn" id="wa" target="_blank" rel="noopener">Apri WhatsApp</a><p>Nel sito vero il messaggio arriva direttamente al salone.</p></div>
+</div></section>
+
+<section class="band" id="lavori"><div class="in">
+ <div class="top"><div><h2>Ultimi lavori</h2><p>Qui ci sono texture disegnate. Nel tuo sito ci vanno le foto dei tuoi tagli e dei tuoi colori.</p></div><div class="frecce"><button type="button" id="prima" aria-label="Precedenti">←</button><button type="button" id="dopo" aria-label="Successivi">→</button></div></div>
+ <ul id="nastro" tabindex="0" aria-label="Galleria dei lavori"></ul>
+</div></section>
+
+<section class="band" id="dove"><div class="in">
+ <div><h2>Orari</h2><p id="stato"></p><ul id="ore"></ul></div>
+ <div><h2>Ci trovi qui</h2><p class="big">Via dei Glicini 24</p><p>Al piano terra, con due posti auto davanti al salone. Wi-Fi, caffè e prese per il telefono a ogni postazione.</p><button class="btn" id="chiama" type="button">Chiama il salone</button><canvas id="ciuffo" width="1000" height="500" aria-hidden="true"></canvas></div>
+</div></section>
+</main>
+<footer><div class="in"><a class="logo" href="#inizio">Lume</a><p>Esempio di sito preparato da studiositiweb.</p></div></footer>
+<div id="barra"><div class="in"><div><b id="tot"></b><small id="det"></small></div><a class="btn" href="#prenota">Scegli l'ora</a></div></div>
+<div id="avviso" role="status"></div>
+<script>
+{
+const $=i=>document.getElementById(i),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// nome, radici, lunghezze, punte, fondo chiaro, pulsanti, nota
+const T=[['Ramato','#3a120a','#b8492b','#f7ab72','#fbe9e0','#a63c1f','Caldo e luminoso, sta bene anche con le lentiggini.'],
+['Miele','#3d2410','#b67a35','#fbdc9e','#fbf0dc','#8a5518','Biondo dorato con la radice naturale.'],
+['Castano','#1f120d','#6b3f2a','#c89069','#f3e8e0','#6b3f2a','Profondo, con riflessi nocciola sulle punte.'],
+['Ciliegia','#2a0712','#8e1532','#ea6a84','#fbe4e8','#8e1532','Rosso scuro che si accende al sole.'],
+['Rosa','#4a1a33','#d0688f','#ffcadb','#fdeaf1','#a83a66','Pastello, su una base già schiarita.'],
+['Nero blu','#070b18','#1c2a4f','#7d9ce0','#e6ecf8','#1c2a4f','Nero con un riflesso freddo.'],
+['Platino','#3b3733','#b9ada0','#fffaf2','#f3efe9','#5d554d','Chiarissimo, con radice ombra.']];
+const S=[['Taglio',[['tp','Taglio e piega',[38,45,52],[50,60,70]],['pi','Piega',[20,25,32],[30,40,50]],['sf','Taglio corto e sfumatura',[26,26,26],[35,35,35]]]],
+['Colore',[['ra','Colore alla radice',[42,42,42],[75,75,75]],['co','Colore completo',[55,68,82],[90,105,120]],['ba','Balayage',[95,125,155],[150,180,210]]]],
+['Cura',[['to','Tonalizzante',[25,30,35],[20,20,20]],['ri','Trattamento ristrutturante',[28,34,40],[25,30,35]],['br','Barba',[15,15,15],[20,20,20]]]]];
+const TUTTI=S.flatMap(g=>g[1]),L=['Corti','Medi','Lunghi'],CHI=['Il primo libero','Giada','Nico','Sara'];
+const ORE=[null,null,[570,1170],[570,1170],[570,1260],[570,1170],[540,1080]],GG=['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+const hm=m=>`${m/60|0}:${String(m%60).padStart(2,'0')}`,dur=m=>(m>=60?`${m/60|0} h`:'')+(m%60?`${m>=60?' ':''}${m%60} min`:'');
+const st={t:0,l:1,s:['tp'],c:0,g:0,o:-1};
+const FESTE=['1/1','6/1','25/4','1/5','2/6','15/8','1/11','8/12','25/12','26/12'],aperto=d=>ORE[d.getDay()]&&!FESTE.includes(d.getDate()+'/'+(d.getMonth()+1));
+const giorni=[];for(let d=new Date(),i=0;giorni.length<6;i++){d=new Date();d.setDate(d.getDate()+1+i);if(aperto(d))giorni.push(d)}
+const conta=()=>st.s.reduce((a,k)=>{const v=TUTTI.find(x=>x[0]==k);return[a[0]+v[2][st.l],a[1]+v[3][st.l]]},[0,0]);
+const slot=()=>{const[a,z]=ORE[giorni[st.g].getDay()],d=Math.max(30,conta()[1]),r=[];for(let m=a,i=0;m+d<=z;m+=45,i++)if((i*7+st.g*5+st.c*3)%5<2)r.push(m);return r.slice(0,8)};
+const premi=(box,arr,sel)=>{const f=box.contains(document.activeElement)?document.activeElement.dataset.i:null;box.innerHTML=arr.map((h,i)=>`<button type="button" data-i="${i}" aria-pressed="${i==sel}">${h}</button>`).join('');if(f!=null)box.children[f]?.focus()};
+let avv;const avviso=t=>{$('avviso').textContent=t;$('avviso').classList.add('si');clearTimeout(avv);avv=setTimeout(()=>$('avviso').classList.remove('si'),4200)};
+
+// --- chioma in WebGL
+const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+const FS=`precision highp float;uniform vec2 r,m,v;uniform float t,amp,fr,seme,zoom;uniform vec3 A,B,C;
+float h(float n){return fract(sin(n*127.1+seme*3.7)*43758.5453);}
+float h2(vec2 p){p=fract(p*vec2(.1031,.1130));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+vec4 strato(vec2 p,float k,float q,float s,float e){
+ float a=amp*(.25+.95*p.y)*e, ph=p.y*fr+p.x*1.5+s*2.1+t*.45+1.6*n(vec2(p.x*1.4+s*7.,p.y*.6));
+ float u=p.x+a*sin(ph)+a*.32*sin(ph*2.1+s+t*.3);
+ vec2 d=p-m;u-=dot(v,vec2(1.,.15))*exp(-dot(d,d)*9.);
+ float c=u*k+.55*n(vec2(u*k*.8+s*11.,p.y*1.7))+s*3.3,id=floor(c),f=fract(c),pr=sqrt(max(0.,1.-pow(2.*f-1.,2.)));
+ float fine=n(vec2(u*330.+s*40.,p.y*3.))*.55+n(vec2(u*120.+id*9.,p.y*2.))*.45;
+ float cres=.5+.5*sin(ph+1.15+(f-.5)*1.1+h(id+s*17.)*1.3);
+ float luce=pow(cres,5.)*(.35+.9*fine)*(.35+.65*pr);
+ float bal=smoothstep(.12,1.05,p.y+.28*(h(id+s*5.)-.5)+.1*(fine-.5));
+ vec3 col=mix(A,B,clamp(.12+bal*1.25,0.,1.));col=mix(col,C,smoothstep(.45,1.15,bal)*.5);
+ col*=.42+.62*pr*(.55+.6*fine)+.18*cres;col+=(C-col*.35)*luce*(.28+.62*bal);
+ float al=step(q,h(id+s*31.))*smoothstep(.0,.42,pr-.3*fine);return vec4(col,al);}
+void main(){vec2 p=gl_FragCoord.xy/r.y;p.y=1.-p.y;p*=zoom;
+ vec4 a=strato(p,4.2,-1.,1.,1.);vec3 c=a.rgb*(.55+.45*a.a)*.72;
+ for(int i=0;i<3;i++){float s=float(i)+2.;float k=3.1+float(i)*1.7;vec4 o=strato(p+vec2(.012,-.018),k,.36,s,1.+.16*s);c*=1.-.45*o.a;o=strato(p,k,.36,s,1.+.16*s);c=mix(c,o.rgb*(.8+.1*float(i)),o.a);}
+ gl_FragColor=vec4(pow(clamp(c,0.,1.),vec3(.92)),1.);}`;
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+function tela(cv,op={}){const g=cv.getContext('webgl',{antialias:false,preserveDrawingBuffer:!!op.ferma});if(!g)return null;
+ const p=g.createProgram();for(const[k,s]of[[g.VERTEX_SHADER,VS],[g.FRAGMENT_SHADER,FS]]){const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS)){console.warn(g.getShaderInfoLog(o));return null}g.attachShader(p,o)}
+ g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))return null;g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const a=g.getAttribLocation(p,'a');g.enableVertexAttribArray(a);g.vertexAttribPointer(a,2,g.FLOAT,false,0,0);
+ const U={};for(const n of['r','m','v','t','amp','fr','seme','zoom','A','B','C'])U[n]=g.getUniformLocation(p,n);
+ return o=>{g.viewport(0,0,cv.width,cv.height);g.uniform2f(U.r,cv.width,cv.height);g.uniform2f(U.m,...o.m);g.uniform2f(U.v,...o.v);for(const n of['t','amp','fr','seme','zoom'])g.uniform1f(U[n],o[n]);for(const n of['A','B','C'])g.uniform3f(U[n],...o[n]);g.drawArrays(g.TRIANGLES,0,3)}}
+const cv=$('chioma'),pinta=tela(cv),col=[1,2,3].map(i=>rgb(T[0][i])),P={m:[9,9],v:[0,0],w:[0,0]};
+let vista=true,ultimo=0,tempo=2,giro=0,q=1;
+const misura=()=>{const b=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5)*q;cv.width=Math.max(2,b.width*d);cv.height=Math.max(2,b.height*d)};
+let lenti=0;
+const passo=ms=>{giro=0;const dt=Math.min(.05,(ms-ultimo)/1000||0);if(ms-ultimo>42&&ms-ultimo<400){if(++lenti>14&&q>.5){q*=.75;lenti=0;misura()}}else lenti=Math.max(0,lenti-1);ultimo=ms;
+ if(!calmo)tempo+=dt;let muove=0;for(let i=0;i<3;i++){const z=rgb(T[st.t][i+1]);for(let j=0;j<3;j++){const e=z[j]-col[i][j];col[i][j]+=calmo?e:e*Math.min(1,dt*4);muove+=Math.abs(e)}}
+ for(let j=0;j<2;j++){P.v[j]+=(P.w[j]-P.v[j])*Math.min(1,dt*9);P.w[j]*=Math.exp(-dt*2.2)}
+ pinta({m:P.m,v:P.v,t:tempo,amp:.075,fr:7.2,seme:1,zoom:1,A:col[0],B:col[1],C:col[2]});if(vista&&!calmo)via()};
+const via=()=>{if(pinta&&!giro)giro=requestAnimationFrame(passo)};
+if(pinta){misura();via();const ro=new ResizeObserver(()=>{misura();via()});ro.observe(cv);const io=new IntersectionObserver(e=>{vista=e[0].isIntersecting;if(vista)via()});io.observe(cv);
+ let px=null;cv.parentElement.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect(),x=(e.clientX-b.left)/b.height,y=(e.clientY-b.top)/b.height;if(px){P.w[0]=Math.max(-.16,Math.min(.16,P.w[0]+(x-px[0])*1.1));P.w[1]=Math.max(-.16,Math.min(.16,P.w[1]+(y-px[1])*.6))}px=[x,y];P.m=[x,y];via()});cv.parentElement.addEventListener('pointerleave',()=>px=null)}
+
+let ciuffo=()=>{};
+// --- galleria: stesse ciocche, forme diverse
+const G=[['Onde morbide','Balayage ramato',0,.085,7.5,3,1],['Liscio lungo','Platino con radice ombra',6,.012,3,5,.8],['Ricci pieni','Castano nocciola',2,.05,24,8,1.25],['Mosso naturale','Biondo miele',1,.06,10,12,1.1],['Liscio lucido','Nero blu',5,.018,4,15,.7],['Onde strette','Rosa pastello',4,.055,16,21,1],['Piega ampia','Rosso ciliegia',3,.11,5.5,27,.9]];
+$('nastro').innerHTML=G.map(g=>`<li><canvas width="480" height="600" role="img" aria-label="Capelli: ${g[0]}, ${g[1]}"></canvas><b>${g[0]}</b><small>${g[1]}</small></li>`).join('');
+{const o=document.createElement('canvas');o.width=480;o.height=600;const d=tela(o,{ferma:1});if(d)document.querySelectorAll('#nastro canvas').forEach((c,i)=>{const g=G[i],t=T[g[2]];d({m:[9,9],v:[0,0],t:g[5],amp:g[3],fr:g[4],seme:g[5],zoom:g[6],A:rgb(t[1]),B:rgb(t[2]),C:rgb(t[3])});c.getContext('2d').drawImage(o,0,0)});
+ if(d)ciuffo=()=>{const t=T[st.t],c=$('ciuffo');o.width=c.width;o.height=c.height;d({m:[9,9],v:[0,0],t:9,amp:.09,fr:6,seme:33,zoom:1,A:rgb(t[1]),B:rgb(t[2]),C:rgb(t[3])});c.getContext('2d').drawImage(o,0,0)}}
+const scorri=v=>$('nastro').scrollBy({left:v*356,behavior:calmo?'auto':'smooth'});$('prima').onclick=()=>scorri(-1);$('dopo').onclick=()=>scorri(1);
+$('nastro').addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();scorri(e.key=='ArrowRight'?1:-1)}});
+
+// --- disegno dello stato
+function tinta(){const t=T[st.t],r=document.documentElement.style;['--deep','--mid','--light','--tint','--btn'].forEach((n,i)=>r.setProperty(n,t[i+1]));$('tn').textContent=t[0];$('td').textContent=t[6];[...$('tinte').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==st.t));ciuffo();via()}
+function aggiorna(){
+ premi($('lun'),L,st.l);premi($('chi'),CHI,st.c);
+ premi($('giorni'),giorni.map(d=>`${GG[d.getDay()].slice(0,3)}<b>${d.getDate()}</b>${d.toLocaleDateString('it-IT',{month:'short'})}`),st.g);
+ const o=slot();if(st.o>=0&&!o.includes(st.o))st.o=-1;premi($('orari'),o.map(hm),o.indexOf(st.o));if(!o.length)$('orari').textContent='Nessun orario per tutti questi servizi: prova un altro giorno.';
+ document.querySelectorAll('.voce').forEach(b=>{const v=TUTTI.find(x=>x[0]==b.dataset.k);b.setAttribute('aria-pressed',st.s.includes(v[0]));b.querySelector('small').textContent=dur(v[3][st.l]);b.querySelector('.big').textContent=v[2][st.l]+' €'});
+ const[e,m]=conta(),k=st.s.length,g=giorni[st.g];$('tot').textContent=e+' €';$('det').textContent=`${k} ${k==1?'servizio':'servizi'}, ${dur(m)}`;
+ const nomi=TUTTI.filter(v=>st.s.includes(v[0])).map(v=>v[1].toLowerCase());
+ const colore=st.voglio||st.s.some(x=>'ra co ba to'.includes(x))?`\nColore che mi piace: ${T[st.t][0].toLowerCase()}`:'';
+ const testo=k?`Ciao Lume! Vorrei prenotare ${nomi.length>1?nomi.slice(0,-1).join(', ')+' e '+nomi.at(-1):nomi[0]}.\nCapelli: ${L[st.l].toLowerCase()}${colore}\nQuando: ${GG[g.getDay()].toLowerCase()} ${g.toLocaleDateString('it-IT',{day:'numeric',month:'long'})}${st.o>=0?' alle '+hm(st.o):', orario da decidere'}${st.c?`\nCon: ${CHI[st.c]}`:''}\nTotale indicativo: ${e} €`:'Scegli almeno un servizio dal listino e il messaggio si scrive da solo.';
+ $('msg').textContent=testo;const w=$('wa');if(k){w.href='https://wa.me/?text='+encodeURIComponent(testo);w.textContent='Apri WhatsApp'}else{w.href='#servizi';w.textContent='Vai al listino'}w.target=k?'_blank':'';barra()}
+let inS=false,inP=false;const barra=()=>$('barra').classList.toggle('su',inS&&!inP&&st.s.length>0);
+const ios=new IntersectionObserver(e=>{for(const x of e)x.target.id=='listino'?inS=x.isIntersecting:inP=x.isIntersecting;barra()},{threshold:.12});ios.observe($('listino'));ios.observe($('prenota'));
+
+$('tinte').innerHTML=T.map((t,i)=>`<button type="button" data-i="${i}" aria-label="${t[0]}" title="${t[0]}" style="background:linear-gradient(160deg,${t[1]},${t[2]} 45%,${t[3]})"></button>`).join('');
+$('listino').innerHTML=S.map(g=>`<div><h3>${g[0]}</h3>${g[1].map(v=>`<button type="button" class="voce" data-k="${v[0]}"><b>${v[1]}</b><small></small><span class="big"></span><i></i></button>`).join('')}</div>`).join('');
+const su=(id,f)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b){f(b);aggiorna()}});
+su('tinte',b=>{st.t=+b.dataset.i;tinta()});su('lun',b=>st.l=+b.dataset.i);su('chi',b=>st.c=+b.dataset.i);su('giorni',b=>{st.g=+b.dataset.i;st.o=-1});su('orari',b=>st.o=slot()[+b.dataset.i]);
+su('listino',b=>{const k=b.dataset.k;st.s=st.s.includes(k)?st.s.filter(x=>x!=k):[...st.s,k]});
+$('voglio').onclick=()=>{st.voglio=1;if(!st.s.some(x=>'ra co ba'.includes(x)))st.s=[...st.s,'co'];aggiorna();$('servizi').scrollIntoView({behavior:calmo?'auto':'smooth'});avviso(`${T[st.t][0]}: ho aggiunto il colore completo.`)};
+$('chiama').onclick=()=>avviso('Questo è un esempio: nel sito vero, da qui parte la telefonata al salone.');
+
+const ora=new Date(),dd=ora.getDay(),mm=ora.getHours()*60+ora.getMinutes(),oggi=aperto(ora)?ORE[dd]:null;
+$('ore').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i==dd?'oggi':''}"><span>${GG[i]}</span><span>${ORE[i]?hm(ORE[i][0])+' – '+hm(ORE[i][1]):'Chiuso'}</span></li>`).join('');
+{let s;if(oggi&&mm>=oggi[0]&&mm<oggi[1])s=`Adesso siamo aperti, fino alle ${hm(oggi[1])}.`;else if(oggi&&mm<oggi[0])s=`Apriamo oggi alle ${hm(oggi[0])}.`;else{const g=giorni[0];s=`Adesso siamo chiusi. Riapriamo ${GG[g.getDay()].toLowerCase()} alle ${hm(ORE[g.getDay()][0])}.`}$('stato').textContent=s}
+const parti=d=>{if(d&&Array.isArray(d.s))Object.assign(st,d);tinta();aggiorna()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...st}));hot?.ready?hot.ready(parti):parti();
+}
+</script>
+</body>
+</html>
